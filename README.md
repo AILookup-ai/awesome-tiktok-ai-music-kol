@@ -39,22 +39,22 @@ Active TikTok AI music creators with more than 10,000 followers, ranked by follo
 <tr>
 <td width="6%" align="left" valign="middle"><strong>3</strong></td>
 <td width="47%" align="left" valign="middle">
-<p><img src="https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/93ec617677399116f04f042215b641f1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&amp;refresh_token=47e26190&amp;x-expires=1795780800&amp;x-signature=llOZ7gZYmMrU48Tlu%2BPZvSoMAL0%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast5" width="64" height="64" alt=""> <strong><a href="https://www.tiktok.com/@ai.music922">AI MUSIC</a></strong></p>
-<p><strong>19.5K</strong> followers · <strong>84K</strong> total likes · <strong>124</strong> videos</p>
+<p><img src="https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/93ec617677399116f04f042215b641f1~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&amp;refresh_token=967189ae&amp;x-expires=1796040000&amp;x-signature=nNqIq6fiO6QrDg1pLa%2FdR8MSqR4%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast8" width="64" height="64" alt=""> <strong><a href="https://www.tiktok.com/@ai.music922">AI MUSIC</a></strong></p>
+<p><strong>19.6K</strong> followers · <strong>84.7K</strong> total likes · <strong>126</strong> videos</p>
 <p>please fallow me 🙏🙏🙏❤❤❤ موسیقی با هوش مصنوعی صدا های خاص و آینده محور انتشارات روزانه آثار جدید مناسب سلیقه های متفاوت…</p>
 <!-- channel_id:7643097780340786197 -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.tiktok.com/@ai.music922/video/7711719943544311046"><img src="https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oIiL5xERiYawBqqWPQYIiBsPVFHWAINEAaBS1~tplv-tiktokx-origin.image?dr=9636&amp;x-expires=1795780800&amp;x-signature=T%2Fb%2BpLPqyeZ3LqS73CEBPy0V31U%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=81f88b70&amp;shcp=43f4a2f9&amp;idc=useast5" width="320" alt=""></a>
-<p><strong><a href="https://www.tiktok.com/@ai.music922/video/7711719943544311046">آهنگ هوش مصنوعی (مجنون تو ام) بشنوید و لذت ببرید.
+<a href="https://www.tiktok.com/@ai.music922/video/7712813255399460148"><img src="https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocPnDTeG4IgwjeWIsavyQERtJCtADIIeLCm5QA~tplv-tiktokx-origin.image?dr=9636&amp;x-expires=1796040000&amp;x-signature=ulanFTRl8PrINGnACuOTAwLZMLo%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=81f88b70&amp;shcp=43f4a2f9&amp;idc=useast8" width="320" alt=""></a>
+<p><strong><a href="https://www.tiktok.com/@ai.music922/video/7712813255399460148">آهنگ هوش مصنوعی (مادر) بشنوید و لذت ببرید.
 برای شنیدن آهنگ های جدید لطفا صفحه ای مارا فالو کنید.
 لایک، کمنت و شییر را فراموش نکنید. 
-#fyp 
-#foryou 
+#foryouシ 
+#explore 
 #highlight 
-#followers 
-#explore</a></strong></p>
-<p>Published 2026-11-24 · 294 views</p>
+#follower 
+#fypシ</a></strong></p>
+<p>Published 2026-11-27 · 1.1K views</p>
 </td>
 </tr>
 </tbody>
