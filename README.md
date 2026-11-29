@@ -25,15 +25,15 @@ Active TikTok AI music creators with more than 10,000 followers, ranked by follo
 <tr>
 <td width="6%" align="left" valign="middle"><strong>2</strong></td>
 <td width="47%" align="left" valign="middle">
-<p><img src="https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/2cccc49897d7051476d536f01be1e16f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&amp;refresh_token=e7929f47&amp;x-expires=1795780800&amp;x-signature=u7oEh4KdHMaxiLrqmj837%2FB9%2BnI%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast8" width="64" height="64" alt=""> <strong><a href="https://www.tiktok.com/@phasesyndicate">PhaseSyndicate</a></strong></p>
-<p><strong>252.9K</strong> followers · <strong>2.3M</strong> total likes · <strong>146</strong> videos</p>
+<p><img src="https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/2cccc49897d7051476d536f01be1e16f~tplv-tiktokx-cropcenter:720:720.jpeg?dr=14579&amp;refresh_token=1611eba4&amp;x-expires=1796126400&amp;x-signature=bN0%2F4aqMaJuA9bkTUdQF31Cxhnk%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=my3" width="64" height="64" alt=""> <strong><a href="https://www.tiktok.com/@phasesyndicate">PhaseSyndicate</a></strong></p>
+<p><strong>253.1K</strong> followers · <strong>2.3M</strong> total likes · <strong>146</strong> videos</p>
 <p>Original &amp; official PhaseSyndicate. AI assisted sound experiments 🧪 PhaseSyndicate on all platforms. 👇🏻 Stream all song…</p>
 <!-- channel_id:7596807527804306445 -->
 </td>
 <td width="47%" valign="top">
-<a href="https://www.tiktok.com/@phasesyndicate/video/7711441260975852831"><img src="https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oIEFRYSERI2AwV6ffUEBpyDrWvpFEEKIBA8riB~tplv-tiktokx-origin.image?dr=9636&amp;x-expires=1795780800&amp;x-signature=FKILKGvJCHYITWnBs4%2BAZyEnfEE%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=81f88b70&amp;shcp=43f4a2f9&amp;idc=useast8" width="320" alt=""></a>
+<a href="https://www.tiktok.com/@phasesyndicate/video/7711441260975852831"><img src="https://p16-common-sign.tiktokcdn.com/tos-useast8-p-0068-tx2/oIEFRYSERI2AwV6ffUEBpyDrWvpFEEKIBA8riB~tplv-tiktokx-origin.image?dr=14575&amp;x-expires=1796126400&amp;x-signature=zH8LHr0svP%2FJD5XqH7nGQ6r0mp4%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=81f88b70&amp;shcp=43f4a2f9&amp;idc=my3" width="320" alt=""></a>
 <p><strong><a href="https://www.tiktok.com/@phasesyndicate/video/7711441260975852831">Blasted [music &amp; visuals by PhaseSyndicate] #musictok #aiartist #fyp</a></strong></p>
-<p>Published 2026-11-23 · 12K views</p>
+<p>Published 2026-11-23 · 26.4K views</p>
 </td>
 </tr>
 <tr>
