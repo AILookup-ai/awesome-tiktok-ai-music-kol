@@ -69,6 +69,26 @@ Active TikTok AI music creators with more than 10,000 followers, ranked by follo
 <p>Published 2026-11-29 · 180 views</p>
 </td>
 </tr>
+<tr>
+<td width="6%" align="left" valign="middle"><strong>4</strong></td>
+<td width="47%" align="left" valign="middle">
+<p><img src="https://p19-common-sign.tiktokcdn-eu.com/tos-no1a-avt-0068c001-no/62ad5f2c6648cdcb294ebddf69272a2d~tplv-tiktokx-cropcenter:720:720.jpeg?dr=10399&amp;refresh_token=474be952&amp;x-expires=1796299200&amp;x-signature=p5O9A3oU94PRbNlowNJTDGE86jM%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=a5d48078&amp;shcp=81f88b70&amp;idc=useast2b" width="64" height="64" alt=""> <strong><a href="https://www.tiktok.com/@steve.finch.ai">Steve Finch</a></strong></p>
+<p><strong>11.1K</strong> followers · <strong>130.3K</strong> total likes · <strong>196</strong> videos</p>
+<p>Creating ai FlashMob worlds with cool ai music, and passion. Links/info below</p>
+<!-- channel_id:7337421515874370592 -->
+</td>
+<td width="47%" valign="top">
+<a href="https://www.tiktok.com/@steve.finch.ai/video/7708005873192324374"><img src="https://p16-common-sign.tiktokcdn-us.com/tos-no1a-p-0037-no/ogGJh1ljAvAiP0VAWlADr4DtBaIEEiYBhArip~tplv-tiktokx-origin.image?dr=9636&amp;x-expires=1796299200&amp;x-signature=%2F7Qw6aa5Faq%2BAf5327Qek%2BXXZFE%3D&amp;t=4d5b0474&amp;ps=13740610&amp;shp=81f88b70&amp;shcp=43f4a2f9&amp;idc=useast5" width="320" alt=""></a>
+<p><strong><a href="https://www.tiktok.com/@steve.finch.ai/video/7708005873192324374">This one&#x27;s called &quot;Losing a Queen&quot; and is sung by ai singer &quot;Abi Z&quot;
+I created the music with the help of #suno and the visuals using #midjourney.
+
+All my creations are available to stream in full across most streaming platforms including youtube
+https://www.&#8203;youtube.com/&#8203;@Steve-Finch&#8203;-Ai/videos
+
+I really appreciate you taking the time to watch what I create.</a></strong></p>
+<p>Published 2026-11-28 · 1.1K views</p>
+</td>
+</tr>
 </tbody>
 </table>
 
